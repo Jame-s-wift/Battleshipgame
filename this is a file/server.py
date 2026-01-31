@@ -1,0 +1,5 @@
+import socket
+
+IP = "127.0.0.0"
+PORT = 6768
+
